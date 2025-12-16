@@ -1,0 +1,154 @@
+/* Navbar Styles */
+
+.navbar {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+.navbar-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+@media (min-width: 640px) {
+  .navbar-container {
+    padding: 0 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .navbar-container {
+    padding: 0 2rem;
+  }
+}
+
+.navbar-content {
+  display: flex;
+  justify-content: space-between;
+  height: 4rem;
+}
+
+.navbar-left {
+  display: flex;
+}
+
+.navbar-logo-link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.navbar-logo-icon {
+  width: 2rem;
+  height: 2rem;
+  color: #2563eb;
+}
+
+.navbar-logo-text {
+  margin-left: 0.5rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.navbar-nav {
+  display: none;
+  margin-left: 2rem;
+  gap: 2rem;
+}
+
+@media (min-width: 640px) {
+  .navbar-nav {
+    display: flex;
+  }
+}
+
+.navbar-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem;
+  color: #111827;
+  text-decoration: none;
+  transition: color 0.2s ease;
+  font-weight: 500;
+}
+
+.navbar-link:hover {
+  color: #2563eb;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.navbar-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-decoration: none;
+}
+
+.navbar-btn-icon {
+  width: 1rem;
+  height: 1rem;
+}
+
+.navbar-btn-admin {
+  background-color: #9333ea;
+  color: #ffffff;
+  border: 1px solid transparent;
+}
+
+.navbar-btn-admin:hover {
+  background-color: #7e22ce;
+}
+
+.navbar-btn-profile {
+  background-color: #ffffff;
+  color: #374151;
+  border: 1px solid #d1d5db;
+}
+
+.navbar-btn-profile:hover {
+  background-color: #f9fafb;
+}
+
+.navbar-btn-logout {
+  background-color: #dc2626;
+  color: #ffffff;
+  border: 1px solid transparent;
+}
+
+.navbar-btn-logout:hover {
+  background-color: #b91c1c;
+}
+
+.navbar-btn-login {
+  background-color: #ffffff;
+  color: #374151;
+  border: 1px solid #d1d5db;
+}
+
+.navbar-btn-login:hover {
+  background-color: #f9fafb;
+}
+
+.navbar-btn-register {
+  background-color: #2563eb;
+  color: #ffffff;
+  border: 1px solid transparent;
+}
+
+.navbar-btn-register:hover {
+  background-color: #1d4ed8;
+}

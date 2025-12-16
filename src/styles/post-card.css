@@ -1,0 +1,105 @@
+/* Post Card Styles */
+
+.post-card {
+  background-color: #ffffff;
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  transition: box-shadow 0.2s ease;
+}
+
+.post-card:hover {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.post-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.75rem;
+}
+
+.post-card-header-content {
+  flex: 1;
+}
+
+.post-card-title {
+  color: #111827;
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.post-card-meta {
+  color: #6b7280;
+  font-size: 0.875rem;
+}
+
+.post-card-delete-btn {
+  margin-left: 1rem;
+  padding: 0.5rem;
+  color: #dc2626;
+  background: none;
+  border: none;
+  border-radius: 9999px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.post-card-delete-btn:hover {
+  background-color: #fef2f2;
+}
+
+.post-card-delete-btn .icon {
+  width: 1rem;
+  height: 1rem;
+}
+
+.post-card-content {
+  color: #374151;
+  white-space: pre-wrap;
+  line-height: 1.5;
+  margin-bottom: 1rem;
+}
+
+.post-card-footer {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.post-card-like-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.post-card-like-btn.liked {
+  background-color: #fee2e2;
+  color: #dc2626;
+}
+
+.post-card-like-btn:not(.liked) {
+  background-color: #f3f4f6;
+  color: #4b5563;
+}
+
+.post-card-like-btn:not(.liked):hover {
+  background-color: #e5e7eb;
+}
+
+.post-card-like-btn .icon {
+  width: 1rem;
+  height: 1rem;
+}
+
+.post-card-like-btn.liked .icon {
+  fill: currentColor;
+}
